@@ -16,7 +16,7 @@ The goal is to make PRML more accessible to students, researchers, and engineers
 
 The solutions are organized by chapter, following the structure of the book:
 
-1. **Introduction** (39/41)
+1. **Introduction** (40/41)
 2. **Probability Distributions** (60/61)
 3. **Linear Models for Regression**  (22/24)
 4. **Linear Models for Classification** (24/26)
